@@ -1,0 +1,4 @@
+kmh,ebno,blocks,both_fail,neural_only_correct,linear_only_correct,both_correct,oracle_bler,oracle_neural_call_fraction
+60,10,30720,0,0,43,30677,0.0,0.0
+120,10,30720,0,0,94,30626,0.0,0.0
+180,10,30720,62,418,501,29739,0.002018229166666667,0.015625
