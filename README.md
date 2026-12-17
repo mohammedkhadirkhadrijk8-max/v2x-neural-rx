@@ -1,5 +1,7 @@
 # V2X Neural RX
 
+[Discuss CRC-triggered retries on the NVIDIA Aerial Forum](https://forums.developer.nvidia.com/t/sionna-phy-v2x-benchmark-at-180-km-h-would-a-crc-triggered-neural-retry-help/392642) · [Failure overlap data](overlap.csv)
+
 [Open the benchmark in Colab](https://colab.research.google.com/github/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/V2X_paired.ipynb) · [CPU data](pilot.csv) · [Statistics](pilot_summary.csv)
 
 **Does a learned receiver still help at highway speeds when the conventional receiver interpolates between pilots?** This independent 6G research project uses NVIDIA Sionna PHY and PyTorch to measure how much the answer depends on the baseline.
