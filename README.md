@@ -1,5 +1,15 @@
 # V2X Neural RX
 
+## v2.0.0 · CRC-triggered neural retry
+
+At 180 km/h and 10 dB, a checksum-triggered second pass recovered **389 of 467** missed blocks in simulation. The median retry took **42.81 ms** on a Tesla T4. The current implementation misses the 0.5 ms slot target.
+
+[Research report](v2/README.md) · [Run in Colab](https://colab.research.google.com/github/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/v2/V2X_CRC.ipynb) · [Signal sweep](v2/trials.csv) · [Latency samples](v2/latency.csv)
+
+![Simulated error rates and measured latency](v2/results.png)
+
+# Earlier study · Pilot interpolation and failure overlap
+
 [Discuss CRC-triggered retries on the NVIDIA Aerial Forum](https://forums.developer.nvidia.com/t/sionna-phy-v2x-benchmark-at-180-km-h-would-a-crc-triggered-neural-retry-help/392642) · [Failure overlap data](overlap.csv)
 
 [Open the benchmark in Colab](https://colab.research.google.com/github/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/V2X_paired.ipynb) · [CPU data](pilot.csv) · [Statistics](pilot_summary.csv)
